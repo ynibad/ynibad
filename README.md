@@ -23,9 +23,9 @@ AI 기반 기능을 활용한 서비스 개발을 통해 데이터 구조 설계
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ### ☁️ DevOps / Infra
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Fly.io](https://img.shields.io/badge/Fly.io-8C8C8C?style=for-the-badge)
 ### 🔧 Tools & Collaboration
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
